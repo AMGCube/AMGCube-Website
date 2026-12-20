@@ -12,7 +12,7 @@
 # --- Identity ---------------------------------------------------------------
 title: Sunnybank Hills Granny Flat          # 项目正式名称
 description: Follow the construction of an 80m² granny flat in Sunnybank Hills, Brisbane, with real project progress documented from site preparation through to completion.
-last_modified_at: 2026-08-22
+last_modified_at: 2026-12-20
 card-title: Nym Ct, Sunnybank Hills         # 列表卡片与详情页标题
 subtitle: Active granny flat project in Sunnybank Hills, Brisbane
 layout: project
@@ -35,7 +35,7 @@ council: Brisbane
 project-status: In Progress
 status-label: In Progress
 status-key: in-progress                     # in-progress | completed
-current-stage: Framing                         # 当前施工阶段
+current-stage: Services                         # 当前施工阶段
 
 # --- Specification ----------------------------------------------------------
 project-type: Granny flat
@@ -61,6 +61,38 @@ og_image: /img/projects/sunnybank-hills-granny-flat/hero.webp
 #   description 选填 · 一到两句说明（填写后显示在图片说明下方）
 #   images      必填 · 至少一张；每张需要 src 和 alt
 progress:
+  - date: 2026-12-19
+    stage: Services
+    title: Electrical and Plumbing Rough-in Completed
+    description: Electrical and plumbing rough-in has been completed inside the home, with service points set out to suit the prefabricated wall panels.
+    images:
+      - src: /img/projects/sunnybank-hills-granny-flat/progress/2026-12-19-services-rough-in.webp
+        alt: Worker on a ladder beneath exposed roof trusses during interior rough-in
+
+  - date: 2026-12-11
+    stage: Enclosure
+    title: Sarking, Windows and Doors Installed
+    description: Wall sarking has been fitted and all windows and external doors have been installed, closing in the building ahead of interior works.
+    images:
+      - src: /img/projects/sunnybank-hills-granny-flat/progress/2026-12-11-sarking-windows-doors.webp
+        alt: Blue wall sarking around newly installed black-framed windows
+
+  - date: 2026-11-09
+    stage: Roofing
+    title: Roof Installed
+    description: The roof sheeting has been installed over the completed trusses, making the structure weathertight.
+    images:
+      - src: /img/projects/sunnybank-hills-granny-flat/progress/2026-11-09-roof-installed.webp
+        alt: Metal roof sheeting above the open wall frames of the granny flat
+
+  - date: 2026-10-13
+    stage: Roofing
+    title: Gutters Installed
+    description: Fascia and gutters have been installed around the roofline, preparing the building for roof sheeting.
+    images:
+      - src: /img/projects/sunnybank-hills-granny-flat/progress/2026-10-13-gutters-installed.webp
+        alt: Fascia and gutters along the roof edge above exposed framing
+
   - date: 2026-09-08
     stage: Framing
     title: Timber Framing Completed
@@ -123,4 +155,4 @@ progress:
 
 This granny flat project is located in Sunnybank Hills QLD 4109 and is currently in progress.
 
-The current recorded stage is **slab**. Further project information and construction updates will be added as the work develops and details become available for publication.
+The roof, windows and external doors are in place. Electrical and plumbing rough-in was completed on 19 December 2026.
